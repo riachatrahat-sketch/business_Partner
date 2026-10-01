@@ -27,6 +27,7 @@ Custom Green + White theme for Business Partner Live, with light and dark mode.
 * Industry pages (8 niches): text is in inc/industries.php.
 
 == Changelog ==
+2.4.1 - Home hero heading animation: words rise in one by one, light sweep over the green words, pulsing badge dot.
 2.4.0 - New industry pages: For Home Services, For Agencies (white label), For Gyms, For Real Estate,
         For E-commerce. All 8 "Who we help" cards on Home now open their own page.
 2.3.2 - Normal mouse pointer hidden on desktop; the green ring and dot replace it (text fields keep the text cursor).

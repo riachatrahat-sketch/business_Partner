@@ -3267,3 +3267,80 @@ a.niche {
 :root[data-theme="dark"] .plan.is-featured {
     border-color: var(--accent-line);
 }
+
+/* ==========================================================
+   Hero heading animation (v2.4.1)
+   Words rise from a mask one by one, green words get a light sweep,
+   the eyebrow dot pulses.
+   ========================================================== */
+.hero-title .hw {
+    display: inline-block;
+    overflow: hidden;
+    vertical-align: top;
+    padding: .06em .02em .14em;
+    margin: -.06em -.02em -.14em;
+}
+
+.hero-title .hw-in {
+    display: inline-block;
+}
+
+.bp-js .hero-title .hw-in {
+    transform: translateY(115%) rotate(4deg);
+    opacity: 0;
+    animation: bpWordUp 1s var(--ease) forwards;
+    animation-delay: calc(.15s + var(--i) * .09s);
+}
+
+.bp-entering .hero-title .hw-in {
+    animation-play-state: paused;
+}
+
+@keyframes bpWordUp {
+    to {
+        transform: none;
+        opacity: 1;
+    }
+}
+
+.hero-title .hw-shine {
+    background-image: linear-gradient(100deg, var(--accent) 0%, var(--accent-2) 35%, #c9f7da 50%, var(--accent-2) 65%, var(--accent) 100%);
+    background-size: 280% 100%;
+    background-position: 100% 0;
+}
+
+.bp-js .hero-title .hw-shine {
+    animation: bpWordUp 1s var(--ease) forwards, bpShine 5.5s ease-in-out infinite;
+    animation-delay: calc(.15s + var(--i) * .09s), calc(1.4s + var(--i) * .12s);
+}
+
+@keyframes bpShine {
+    0%, 55% { background-position: 100% 0; }
+    85%, 100% { background-position: 0% 0; }
+}
+
+:root[data-theme="dark"] .hero-title .hw-shine {
+    background-image: linear-gradient(100deg, var(--accent) 0%, var(--accent-3) 35%, #ffffff 50%, var(--accent-3) 65%, var(--accent) 100%);
+}
+
+/* Eyebrow dot pulse */
+.home-hero .eyebrow::before {
+    position: relative;
+    animation: bpPulse 2.4s ease-out infinite;
+}
+
+@keyframes bpPulse {
+    0% { box-shadow: 0 0 0 0 rgb(var(--g) / .45); }
+    70% { box-shadow: 0 0 0 9px rgb(var(--g) / 0); }
+    100% { box-shadow: 0 0 0 0 rgb(var(--g) / 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .bp-js .hero-title .hw-in,
+    .bp-js .hero-title .hw-shine,
+    .home-hero .eyebrow::before {
+        animation: none;
+        transform: none;
+        opacity: 1;
+    }
+}

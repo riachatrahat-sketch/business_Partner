@@ -20,8 +20,26 @@ $bpl_plans = bpl_plans();
 
 	<div class="container hero-inner">
 		<span class="eyebrow" data-reveal><?php esc_html_e( 'Simple. Scalable. Managed.', 'bplive' ); ?></span>
-		<h1 class="display hero-title" data-reveal style="--d:.08s">
-			Your Complete <span class="text-grad">Tech &amp; Growth</span> Partner
+		<h1 class="display hero-title">
+			<?php
+			// Each word rises in on load; the green words get a soft light sweep.
+			$bpl_words = array(
+				array( 'Your', false ),
+				array( 'Complete', false ),
+				array( 'Tech', true ),
+				array( '&amp;', true ),
+				array( 'Growth', true ),
+				array( 'Partner', false ),
+			);
+			foreach ( $bpl_words as $bpl_wi => $bpl_w ) {
+				printf(
+					'<span class="hw" style="--i:%1$d"><span class="hw-in%2$s">%3$s</span></span> ',
+					(int) $bpl_wi,
+					$bpl_w[1] ? ' text-grad hw-shine' : '',
+					$bpl_w[0] // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed text above.
+				);
+			}
+			?>
 		</h1>
 		<p class="lead hero-lead" data-reveal style="--d:.16s">
 			<?php echo esc_html( sprintf( 'Hire a managed team of %1$s marketing, tech and admin professionals from %2$s/month, or let us build your website, app or software.', bpl_opt( 'plan_people' ), $bpl_plans[0]['price'] ) ); ?>
