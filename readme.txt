@@ -28,6 +28,8 @@ appointment setters, closers and more). Light and dark mode.
 * Industry pages (8 niches): text is in inc/industries.php.
 
 == Changelog ==
+2.5.1 - Process section: all step boxes the same height, icons drawn as SVG (no icon font needed),
+        dots pop in one by one, a light runs along the line and the steps light up in turn.
 2.5.0 - New positioning: "Hire Managed Employees & Grow Your Business" (badge: "Hire your team, managed by us").
         New Home section "Most hired": Video Editor -> Appointment Setter -> Sales Closer, with what each does,
         the result, price and a hire button. New role: Sales Closing. Pricing now shows hours of work per month
