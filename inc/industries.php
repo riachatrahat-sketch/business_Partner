@@ -1,6 +1,6 @@
 <?php
 /**
- * Industry (niche) landing pages: Coaches, Healthcare, Education.
+ * Industry (niche) landing pages.
  * Each page shows how the same BP team and plans work for that industry.
  *
  * @package bplive
@@ -13,7 +13,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Industry pages. key => data.
  *
- * Page slugs: for-coaches, for-healthcare, for-education.
+ * Page slugs: for-coaches, for-healthcare, for-education, for-home-services,
+ * for-agencies, for-gyms, for-real-estate, for-ecommerce.
  *
  * @return array
  */
@@ -174,6 +175,262 @@ function bpl_industries() {
 				array( 'Can you build our school app or management software?', 'Yes. Apps start from ' . bpl_opt( 'price_app' ) . ' and custom software from ' . bpl_opt( 'price_software' ) . '. Book a call and we will quote your project.' ),
 			),
 		),
+		/* ---------------------------------------------------------------
+		 * Home services
+		 * ------------------------------------------------------------- */
+		'home-services' => array(
+			'slug'    => 'for-home-services',
+			'name'    => 'Home Services',
+			'icon'    => 'fas fa-screwdriver-wrench',
+			'eyebrow' => 'For HVAC, plumbing, roofing, cleaning & solar',
+			'title'   => 'Never Miss <span class="text-grad">Another Job.</span>',
+			'lead'    => 'While you are on the roof or under the sink, your team answers every lead, books the job and asks for the review.',
+			'chips'   => array( 'HVAC', 'Plumbing', 'Roofing', 'Cleaning', 'Solar & electrical' ),
+			'pains'   => array(
+				array( 'fas fa-phone-slash', 'Calls ring out while you are on a job', 'A homeowner with a leak calls the next company on Google if nobody picks up.' ),
+				array( 'fas fa-file-invoice-dollar', 'Quotes go out and nobody follows up', 'Estimates sit in inboxes and the customer forgets who came round.' ),
+				array( 'fas fa-star-half-stroke', 'Competitors have more reviews', 'Happy customers rarely leave a review unless someone asks them.' ),
+			),
+			'roles_head' => 'Your Team, Set Up for <span class="text-grad">the Trades</span>',
+			'roles'   => array(
+				array( 'fas fa-headset', 'Appointment Setting', array( 'Call back and text every new lead fast', 'Book jobs and estimates into your calendar', 'Follow up every quote until yes or no' ) ),
+				array( 'fas fa-code', 'CRM & Automation', array( 'Missed-call text back', 'Quote follow-up and job reminders', 'GoHighLevel, Jobber or ServiceTitan set-up' ) ),
+				array( 'fas fa-magnifying-glass-chart', 'Local SEO & Reviews', array( 'Google Business Profile kept active', 'Review request after every job', 'Service-area pages that rank' ) ),
+				array( 'fas fa-bullhorn', 'Media Buying', array( 'Google Local Services and search ads', 'Facebook ads for seasonal offers', 'Cost per booked job in your report' ) ),
+				array( 'fas fa-hashtag', 'Social Media', array( 'Before-and-after job posts', 'Seasonal tips and offers', 'Replies to comments and messages' ) ),
+				array( 'fas fa-film', 'Video Editing', array( 'Job-site clips turned into Reels', 'Team and truck intro videos', 'Short ads from your phone footage' ) ),
+				array( 'fas fa-pen-nib', 'Graphic Design', array( 'Door hangers, flyers and yard signs', 'Truck wrap and uniform artwork', 'Offer graphics for ads' ) ),
+				array( 'fas fa-table-list', 'Admin & Dispatch Support', array( 'Job details entered into your CRM', 'Invoices and payment reminders', 'Supplier and schedule admin' ) ),
+			),
+			'week'    => array(
+				array( 'Mon', 'Weekend leads called back', 'Every missed call and web form from the weekend gets a call or text.' ),
+				array( 'Tue', 'Quotes followed up', 'Every open estimate gets a friendly follow-up message.' ),
+				array( 'Wed', 'Job videos posted', 'Two before-and-after Reels made from your phone clips.' ),
+				array( 'Thu', 'Ads and Google profile', 'Ads checked, new photos and a post added to your Google profile.' ),
+				array( 'Fri', 'Reviews and report', 'Review requests sent and your weekly jobs report delivered.' ),
+			),
+			'plan_tip' => 'Most owner-operators start on Expansion. In your busy season, Growth gives you near full-day call-back cover.',
+			'projects' => array(
+				array( 'fas fa-globe', 'web', 'Website that books jobs', 'Service pages, service areas, reviews and online booking.' ),
+				array( 'fas fa-mobile-screen', 'app', 'Customer app', 'Booking, job updates and maintenance plan reminders.' ),
+				array( 'fas fa-gears', 'software', 'Job & quote tools', 'Quote builder, job tracking and dashboards for your crews.' ),
+			),
+			'note'    => array(
+				'icon'  => 'fas fa-comment-sms',
+				'title' => 'Calls and texts done the right way',
+				'text'  => 'We only call and text people who asked to hear from you, stop the moment someone says stop, and keep to normal hours. All messages go out from your own phone number and CRM.',
+			),
+			'faqs'    => array(
+				array( 'Can your team answer my phone live?', 'Your appointment setter calls back and texts leads during agreed hours, and automations text back missed calls right away. Ask on the discovery call if you need live phone cover.' ),
+				array( 'Do you work with Jobber, ServiceTitan or Housecall Pro?', 'Yes. Your team works inside the tools you already use. If you have none, we can set up GoHighLevel for you.' ),
+				array( 'Can you help in my busy season only?', 'Yes. Move to a plan with more hours for your peak months and back down after. Your project manager plans the season with you.' ),
+				array( 'Do you write the review requests?', 'Yes, in your name and your style. We never write fake reviews; we only ask real customers.' ),
+			),
+		),
+
+		/* ---------------------------------------------------------------
+		 * Marketing agencies (white label)
+		 * ------------------------------------------------------------- */
+		'agencies' => array(
+			'slug'    => 'for-agencies',
+			'name'    => 'Marketing Agencies',
+			'icon'    => 'fas fa-bullseye',
+			'eyebrow' => 'For marketing & digital agencies',
+			'title'   => 'Take On More Clients. <span class="text-grad">Hire Nobody.</span>',
+			'lead'    => 'A white-label team that delivers ads, content, funnels and SEO under your brand, so you can sell more without adding payroll.',
+			'chips'   => array( 'Marketing agencies', 'GoHighLevel agencies', 'Freelancers going agency', 'Consultants' ),
+			'pains'   => array(
+				array( 'fas fa-user-slash', 'Hiring is slow and expensive', 'Every new client means another hire, more payroll and more training.' ),
+				array( 'fas fa-hourglass-half', 'Delivery eats your selling time', 'You are building funnels at night instead of closing the next client.' ),
+				array( 'fas fa-chart-line', 'Margins keep getting thinner', 'Clients want more for the same retainer and freelancers are hit and miss.' ),
+			),
+			'roles_head' => 'Your <span class="text-grad">White-Label</span> Delivery Team',
+			'roles'   => array(
+				array( 'fas fa-code', 'Funnels & CRM', array( 'GoHighLevel snapshots and sub-accounts', 'Funnels, forms and automations', 'Client website builds and edits' ) ),
+				array( 'fas fa-bullhorn', 'Media Buying', array( 'Meta, Google and TikTok campaigns', 'Weekly optimisation and testing', 'Client-ready performance reports' ) ),
+				array( 'fas fa-film', 'Video Editing', array( 'UGC-style ad edits and variations', 'Reels and Shorts for client accounts', 'Captions, hooks and thumbnails' ) ),
+				array( 'fas fa-pen-nib', 'Graphic Design', array( 'Ad creatives in every size', 'Social posts and carousels', 'Landing page and UI design' ) ),
+				array( 'fas fa-hashtag', 'Social Media', array( 'Content calendars per client', 'Posting and community replies', 'Monthly content reports' ) ),
+				array( 'fas fa-magnifying-glass-chart', 'SEO', array( 'Local SEO and Google profiles', 'On-page SEO and blog content', 'Monthly ranking reports' ) ),
+				array( 'fas fa-headset', 'Appointment Setting', array( 'Speed-to-lead for your clients', 'Outreach to book your own sales calls', 'Lead list building' ) ),
+				array( 'fas fa-table-list', 'Admin & Reporting', array( 'Client reporting dashboards', 'CRM clean-up and data entry', 'Onboarding checklists' ) ),
+			),
+			'week'    => array(
+				array( 'Mon', 'New client onboarded', 'Sub-account, funnel and tracking set up from your snapshot.' ),
+				array( 'Tue', 'Ad creatives delivered', '10 new ad variations edited and designed for two clients.' ),
+				array( 'Wed', 'Campaigns optimised', 'Budgets moved to winners and new tests launched.' ),
+				array( 'Thu', 'Content scheduled', 'Next week of posts planned and scheduled for every client.' ),
+				array( 'Fri', 'Client reports ready', 'White-label reports with your logo, ready to send.' ),
+			),
+			'plan_tip' => 'Agencies with 3–10 clients usually start on Growth for a full-day team. Starter works well for overflow work.',
+			'projects' => array(
+				array( 'fas fa-globe', 'web', 'Client websites', 'Websites you sell to your clients, built and delivered under your brand.' ),
+				array( 'fas fa-mobile-screen', 'app', 'White-label apps', 'Branded mobile apps you can resell to your clients.' ),
+				array( 'fas fa-gears', 'software', 'Agency tools', 'Reporting dashboards, client portals or your own SaaS.' ),
+			),
+			'note'    => array(
+				'icon'  => 'fas fa-user-secret',
+				'title' => 'Fully white label',
+				'text'  => 'Your clients only see your brand. We work in your tools and accounts, never contact your clients unless you ask us to, and are happy to sign an NDA.',
+			),
+			'faqs'    => array(
+				array( 'Will my clients know you exist?', 'No, unless you want them to. Reports, files and emails go out under your brand.' ),
+				array( 'Can the team work across many client accounts?', 'Yes. Your project manager splits the hours across your clients each week based on your priorities.' ),
+				array( 'Do you work with GoHighLevel snapshots?', 'Yes. We can build snapshots, set up sub-accounts and roll out automations for each new client.' ),
+				array( 'What if I lose a client?', 'Nothing changes on your side. The team simply moves the hours to your other clients or your own marketing.' ),
+			),
+		),
+
+		/* ---------------------------------------------------------------
+		 * Gyms & fitness
+		 * ------------------------------------------------------------- */
+		'gyms' => array(
+			'slug'    => 'for-gyms',
+			'name'    => 'Gyms & Fitness',
+			'icon'    => 'fas fa-dumbbell',
+			'eyebrow' => 'For gyms, studios & personal trainers',
+			'title'   => 'More Trials Booked. <span class="text-grad">More Members Staying.</span>',
+			'lead'    => 'Your team replies to every lead in minutes, books the trial, and keeps new members coming back through their first 90 days.',
+			'chips'   => array( 'Independent gyms', 'Boutique studios', 'CrossFit boxes', 'Personal trainers', 'Martial arts' ),
+			'pains'   => array(
+				array( 'fas fa-hourglass-end', 'Leads wait hours for a reply', 'By the time the front desk calls back, they have joined the gym down the road.' ),
+				array( 'fas fa-person-walking-arrow-right', 'New members quit in the first months', 'People sign up full of energy, miss a few weeks and cancel.' ),
+				array( 'fas fa-camera', 'Your socials go quiet', 'Coaches are busy coaching, so nobody films, edits or posts.' ),
+			),
+			'roles_head' => 'Your Team, Set Up for <span class="text-grad">Your Gym</span>',
+			'roles'   => array(
+				array( 'fas fa-headset', 'Appointment Setting', array( 'Reply to every lead within minutes', 'Book free trials and intro sessions', 'Chase no-shows and rebook them' ) ),
+				array( 'fas fa-code', 'CRM & Automation', array( 'Trial reminders and follow-ups', 'First-90-days check-in messages', 'Win-back offers for past members' ) ),
+				array( 'fas fa-film', 'Video Editing', array( 'Workout and coaching Reels', 'Member transformation stories, with consent', 'Short ads from class footage' ) ),
+				array( 'fas fa-hashtag', 'Social Media', array( 'Class schedules and challenges', 'Member shout-outs and events', 'Replies to DMs and comments' ) ),
+				array( 'fas fa-bullhorn', 'Media Buying', array( 'Meta ads for trials and challenges', 'January and summer campaigns', 'Cost per trial in your report' ) ),
+				array( 'fas fa-magnifying-glass-chart', 'Local SEO & Reviews', array( 'Google Business Profile updates', 'Review requests from happy members', 'Rank for "gym near me"' ) ),
+				array( 'fas fa-pen-nib', 'Graphic Design', array( 'Challenge and offer graphics', 'Posters and in-gym signage', 'Merch and T-shirt artwork' ) ),
+				array( 'fas fa-table-list', 'Admin & Member Support', array( 'Membership records and freezes', 'Billing reminders', 'Member questions answered' ) ),
+			),
+			'week'    => array(
+				array( 'Mon', 'Weekend leads booked', 'Everyone who asked over the weekend gets a reply and a trial slot.' ),
+				array( 'Tue', 'New members checked in', 'Members in their first 90 days get a friendly check-in message.' ),
+				array( 'Wed', 'Class Reels posted', 'Three short videos edited from your class footage.' ),
+				array( 'Thu', 'No-shows rebooked', 'Missed trials and lapsed members get a call or text.' ),
+				array( 'Fri', 'You get the report', 'Leads, trials booked, joins and cancellations in one message.' ),
+			),
+			'plan_tip' => 'One-location gyms usually start on Expansion. Move up to Growth before January and summer for the sign-up rush.',
+			'projects' => array(
+				array( 'fas fa-globe', 'web', 'Gym website', 'Class schedule, prices and free-trial booking in one fast site.' ),
+				array( 'fas fa-mobile-screen', 'app', 'Member app', 'Class booking, workouts, challenges and push reminders.' ),
+				array( 'fas fa-gears', 'software', 'Gym dashboard', 'Leads, trials, members and churn in one place.' ),
+			),
+			'note'    => array(),
+			'faqs'    => array(
+				array( 'Do you work with Mindbody, Glofox or PushPress?', 'Your team works inside the tools you already use. We can also connect them to GoHighLevel for follow-up.' ),
+				array( 'When should we start before January?', 'October or November is best, so ads, follow-up and onboarding messages are ready before the January rush.' ),
+				array( 'Will you post photos of our members?', 'Only with their permission and your approval. Nothing goes live without your OK.' ),
+				array( 'Can you help us keep members, not just get new ones?', 'Yes. First-90-days check-ins, missed-class nudges and win-back offers are part of the set-up.' ),
+			),
+		),
+
+		/* ---------------------------------------------------------------
+		 * Real estate
+		 * ------------------------------------------------------------- */
+		'real-estate' => array(
+			'slug'    => 'for-real-estate',
+			'name'    => 'Real Estate',
+			'icon'    => 'fas fa-house',
+			'eyebrow' => 'For agents, teams & property managers',
+			'title'   => 'Every Lead Followed Up. <span class="text-grad">Every Listing Seen.</span>',
+			'lead'    => 'Your team calls new leads fast, nurtures them for months until they are ready, and turns every listing into videos and posts.',
+			'chips'   => array( 'Real estate agents', 'Agent teams', 'Brokerages', 'Property managers' ),
+			'pains'   => array(
+				array( 'fas fa-clock', 'Leads are answered too slowly', 'Portal and ad leads go to whoever calls first, and you are out on a showing.' ),
+				array( 'fas fa-calendar-days', 'Long-term leads are forgotten', 'Buyers who are "6 months out" never hear from you again.' ),
+				array( 'fas fa-video', 'Listings need content every week', 'Every new listing needs a video, photos and posts, and it all takes time.' ),
+			),
+			'roles_head' => 'Your Team, Set Up for <span class="text-grad">Real Estate</span>',
+			'roles'   => array(
+				array( 'fas fa-headset', 'ISA / Appointment Setting', array( 'Call and text new leads fast', 'Book buyer consults and listing appointments', 'Long-term follow-up until they are ready' ) ),
+				array( 'fas fa-code', 'CRM & Automation', array( 'Follow Up Boss or GoHighLevel set-up', 'Nurture emails and texts for every lead type', 'New-listing alerts to your database' ) ),
+				array( 'fas fa-film', 'Video Editing', array( 'Listing tours and walkthrough Reels', 'Neighbourhood and market update videos', 'Agent intro and testimonial videos' ) ),
+				array( 'fas fa-hashtag', 'Social Media', array( 'Just listed and just sold posts', 'Local market tips and open houses', 'Replies to comments and DMs' ) ),
+				array( 'fas fa-bullhorn', 'Media Buying', array( 'Seller and buyer lead ads', 'Open-house and listing promotion', 'Cost per lead in your report' ) ),
+				array( 'fas fa-magnifying-glass-chart', 'SEO', array( 'Area and neighbourhood pages', 'Google Business Profile and reviews', 'Blog posts on your local market' ) ),
+				array( 'fas fa-pen-nib', 'Graphic Design', array( 'Listing flyers and brochures', 'Social templates in your brand', 'Signs and mailers' ) ),
+				array( 'fas fa-table-list', 'Transaction Admin', array( 'Listing data entry', 'Showing schedules and feedback', 'Deadlines and document checklists' ) ),
+			),
+			'week'    => array(
+				array( 'Mon', 'New leads called', 'Every weekend lead gets a call, a text and a booked appointment if ready.' ),
+				array( 'Tue', 'Listing video ready', 'Your new listing turned into a Reel, a tour video and three posts.' ),
+				array( 'Wed', 'Long-term nurture', 'Past leads and past clients get a useful market update.' ),
+				array( 'Thu', 'Open house promoted', 'Ads and posts for Saturday’s open house go live.' ),
+				array( 'Fri', 'You get the report', 'New leads, appointments booked and active deals, in one message.' ),
+			),
+			'plan_tip' => 'Solo agents usually start on Starter or Expansion. Teams with an active lead flow get the most from Growth.',
+			'projects' => array(
+				array( 'fas fa-globe', 'web', 'Agent or team website', 'Listings, area pages, home valuation form and lead capture.' ),
+				array( 'fas fa-mobile-screen', 'app', 'Property app', 'Branded app with listings, saved searches and alerts.' ),
+				array( 'fas fa-gears', 'software', 'Property management tools', 'Tenant portal, maintenance requests and rent dashboards.' ),
+			),
+			'note'    => array(
+				'icon'  => 'fas fa-scale-balanced',
+				'title' => 'Fair, honest marketing',
+				'text'  => 'Ads and posts follow fair-housing and local advertising rules, calls and texts go only to people who asked to hear from you, and your team never gives legal or financial advice.',
+			),
+			'faqs'    => array(
+				array( 'Do you work with Follow Up Boss, kvCORE or GoHighLevel?', 'Yes. Your team works inside the CRM you already use and sets up the follow-up for you.' ),
+				array( 'Can your ISA talk about prices or contracts?', 'No. Your team books appointments and follows up. Prices, advice and contracts always stay with you.' ),
+				array( 'Can you edit listing videos from my phone footage?', 'Yes. Send raw clips and photos, and your editor turns them into Reels, tours and posts.' ),
+				array( 'When is the best time to start?', 'Before the spring market. Starting in November to February gives you leads in the pipeline for the busy season.' ),
+			),
+		),
+
+		/* ---------------------------------------------------------------
+		 * E-commerce
+		 * ------------------------------------------------------------- */
+		'ecommerce' => array(
+			'slug'    => 'for-ecommerce',
+			'name'    => 'E-commerce',
+			'icon'    => 'fas fa-bag-shopping',
+			'eyebrow' => 'For Shopify & online brands',
+			'title'   => 'Fresh Ads Every Week. <span class="text-grad">A Store That Runs Itself.</span>',
+			'lead'    => 'Your team makes new ad creatives, runs your campaigns, handles customer support and keeps your store up to date.',
+			'chips'   => array( 'Shopify brands', 'WooCommerce stores', 'Amazon sellers', 'DTC start-ups' ),
+			'pains'   => array(
+				array( 'fas fa-arrows-rotate', 'Ads stop working after a few weeks', 'The same creatives get tired fast, and new ones take time to make.' ),
+				array( 'fas fa-envelope-open-text', 'Customer emails pile up', 'Order questions, returns and DMs eat the whole day.' ),
+				array( 'fas fa-store', 'The store needs constant small jobs', 'New products, collections, banners and discount codes never stop.' ),
+			),
+			'roles_head' => 'Your Team, Set Up for <span class="text-grad">Your Store</span>',
+			'roles'   => array(
+				array( 'fas fa-film', 'Video Editing', array( 'UGC-style ad edits and variations', 'Product videos and unboxings', 'Reels, TikToks and Shorts' ) ),
+				array( 'fas fa-pen-nib', 'Graphic Design', array( 'Static ads in every size', 'Product images and banners', 'Email and landing page design' ) ),
+				array( 'fas fa-bullhorn', 'Media Buying', array( 'Meta, TikTok and Google Shopping', 'New creatives tested every week', 'ROAS and cost per purchase reports' ) ),
+				array( 'fas fa-code', 'Store & Email', array( 'Shopify or WooCommerce updates', 'Klaviyo email and SMS flows', 'Abandoned cart and post-purchase flows' ) ),
+				array( 'fas fa-headset', 'Customer Support', array( 'Order and shipping questions answered', 'Returns and exchanges handled', 'DMs and comments replied to' ) ),
+				array( 'fas fa-hashtag', 'Social Media', array( 'Content calendar for launches and sales', 'Posting and community replies', 'Creator and influencer outreach' ) ),
+				array( 'fas fa-magnifying-glass-chart', 'SEO', array( 'Product and collection page SEO', 'Blog content that brings traffic', 'Marketplace listing optimisation' ) ),
+				array( 'fas fa-table-list', 'Product & Data Admin', array( 'New products uploaded', 'Inventory and price updates', 'Order and sales reports' ) ),
+			),
+			'week'    => array(
+				array( 'Mon', 'Weekend tickets cleared', 'Every order question and DM from the weekend answered.' ),
+				array( 'Tue', 'New ad creatives', '8 new video and image ads ready to test.' ),
+				array( 'Wed', 'Campaigns optimised', 'Winners scaled, tired ads paused and new tests launched.' ),
+				array( 'Thu', 'Store updated', 'New products uploaded and the homepage banner refreshed.' ),
+				array( 'Fri', 'You get the report', 'Sales, ad spend, ROAS and support tickets, in one message.' ),
+			),
+			'plan_tip' => 'Growing stores usually start on Expansion. Move up to Growth from September for Black Friday and the holidays.',
+			'projects' => array(
+				array( 'fas fa-globe', 'web', 'Shopify or WooCommerce store', 'A fast, mobile-first store design built to convert.' ),
+				array( 'fas fa-mobile-screen', 'app', 'Shopping app', 'Your store as an iOS and Android app with push notifications.' ),
+				array( 'fas fa-gears', 'software', 'Custom store tools', 'Inventory sync, custom apps and sales dashboards.' ),
+			),
+			'note'    => array(),
+			'faqs'    => array(
+				array( 'Do you work with Shopify, WooCommerce and Klaviyo?', 'Yes. Your team works inside your store and email tools with the access you give.' ),
+				array( 'How many ad creatives can you make each week?', 'It depends on your plan and how you split the hours. Your project manager agrees a weekly number with you.' ),
+				array( 'Can your team handle customer support?', 'Yes. They answer order, shipping and return questions using replies you approve, and pass anything unusual to you.' ),
+				array( 'When should we start before Black Friday?', 'August or September, so new creatives, flows and support are ready before November.' ),
+			),
+		),
 	);
 }
 
@@ -202,6 +459,11 @@ function bpl_industry_pages() {
 		'for-coaches'    => array( 'For Coaches', 'page-templates/template-for-coaches.php' ),
 		'for-healthcare' => array( 'For Healthcare', 'page-templates/template-for-healthcare.php' ),
 		'for-education'  => array( 'For Education', 'page-templates/template-for-education.php' ),
+		'for-home-services' => array( 'For Home Services', 'page-templates/template-for-home-services.php' ),
+		'for-agencies'      => array( 'For Agencies', 'page-templates/template-for-agencies.php' ),
+		'for-gyms'          => array( 'For Gyms', 'page-templates/template-for-gyms.php' ),
+		'for-real-estate'   => array( 'For Real Estate', 'page-templates/template-for-real-estate.php' ),
+		'for-ecommerce'     => array( 'For E-commerce', 'page-templates/template-for-ecommerce.php' ),
 	);
 }
 
@@ -209,12 +471,21 @@ function bpl_industry_pages() {
  * Create the industry pages once on sites that already ran setup (theme update).
  */
 function bpl_create_industry_pages() {
-	if ( get_option( 'bpl_industry_pages_done' ) ) {
+	// Remember which pages were already created, so a page you delete is not re-created.
+	$done = get_option( 'bpl_industry_pages_created', array() );
+	if ( ! is_array( $done ) ) {
+		$done = array();
+	}
+	if ( get_option( 'bpl_industry_pages_done' ) && ! $done ) {
+		$done = array( 'for-coaches', 'for-healthcare', 'for-education' ); // created by v2.2
+	}
+	$todo = array_diff( array_keys( bpl_industry_pages() ), $done );
+	if ( ! $todo ) {
 		return;
 	}
-	update_option( 'bpl_industry_pages_done', 1 );
-
-	foreach ( bpl_industry_pages() as $slug => $info ) {
+	foreach ( $todo as $slug ) {
+		$info = bpl_industry_pages()[ $slug ];
+		$done[] = $slug;
 		if ( get_page_by_path( $slug ) ) {
 			continue;
 		}
@@ -231,6 +502,7 @@ function bpl_create_industry_pages() {
 			update_post_meta( $id, '_wp_page_template', $info[1] );
 		}
 	}
+	update_option( 'bpl_industry_pages_created', array_values( array_unique( $done ) ) );
 }
 add_action( 'admin_init', 'bpl_create_industry_pages' );
 add_action( 'after_switch_theme', 'bpl_create_industry_pages', 30 );

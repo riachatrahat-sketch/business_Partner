@@ -200,11 +200,11 @@ function bpl_niches() {
 		array( 'fas fa-stethoscope', 'Healthcare & clinics', 'Med spas, dental and private clinics: fast follow-up, recalls and reviews.', 'for-healthcare' ),
 		array( 'fas fa-chalkboard-user', 'Coaches & creators', 'Clips, funnels, DM setting and community set-up.', 'for-coaches' ),
 		array( 'fas fa-graduation-cap', 'Education', 'Admissions marketing, enquiry follow-up and admin.', 'for-education' ),
-		array( 'fas fa-screwdriver-wrench', 'Home services', 'Roofing, HVAC, plumbing, cleaning: never miss a call again.' ),
-		array( 'fas fa-bullseye', 'Marketing agencies', 'White-label team so you can take on more clients.' ),
-		array( 'fas fa-dumbbell', 'Gyms & fitness', 'Fast lead follow-up and member retention.' ),
-		array( 'fas fa-house', 'Real estate', 'Long-term follow-up and listing videos.' ),
-		array( 'fas fa-bag-shopping', 'E-commerce', 'Ad creatives, product content and support.' ),
+		array( 'fas fa-screwdriver-wrench', 'Home services', 'Roofing, HVAC, plumbing, cleaning: never miss a call again.', 'for-home-services' ),
+		array( 'fas fa-bullseye', 'Marketing agencies', 'White-label team so you can take on more clients.', 'for-agencies' ),
+		array( 'fas fa-dumbbell', 'Gyms & fitness', 'Fast lead follow-up and member retention.', 'for-gyms' ),
+		array( 'fas fa-house', 'Real estate', 'Long-term follow-up and listing videos.', 'for-real-estate' ),
+		array( 'fas fa-bag-shopping', 'E-commerce', 'Ad creatives, product content and support.', 'for-ecommerce' ),
 	);
 }
 

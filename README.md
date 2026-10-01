@@ -3,7 +3,7 @@
 Custom WordPress theme for [businesspartner.live](https://businesspartner.live).
 Green + White brand, light and dark mode, smooth animations, and Elementor support.
 
-**Version:** 2.3.2 · **Requires:** WordPress 6.0+, PHP 7.4+
+**Version:** 2.4.0 · **Requires:** WordPress 6.0+, PHP 7.4+
 
 ## Install on WordPress
 
@@ -21,10 +21,10 @@ Green + White brand, light and dark mode, smooth animations, and Elementor suppo
 | `assets/js/home.js` | Home hero mouse parallax |
 | `assets/js/live-search.js` | Search on Careers, Clients and Projects |
 | `front-page.php` | Home page |
-| `page-templates/` | About, Services, Pricing (Hire Us), Hire Team, Start a Project, Contact, Careers, Clients, Projects, For Coaches, For Healthcare, For Education |
+| `page-templates/` | About, Services, Pricing (Hire Us), Hire Team, Start a Project, Contact, Careers, Clients, Projects and the 8 industry pages |
 | `template-parts/` | Reusable sections (pricing, process, FAQ, CTA, industry page, …) |
 | `inc/content.php` | Team roles, plans, process steps, FAQ, niches |
-| `inc/industries.php` | Text for the Coaches, Healthcare and Education pages |
+| `inc/industries.php` | Text for the 8 industry pages (Coaches, Healthcare, Education, Home Services, Agencies, Gyms, Real Estate, E-commerce) |
 | `inc/customizer.php` | Settings in **Appearance → Customize → Business Partner Settings** |
 | `inc/setup-content.php` | Creates pages and menus on activation; removes Blog from menus |
 | `inc/elementor.php` | Elementor compatibility |

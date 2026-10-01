@@ -10,7 +10,8 @@ Custom Green + White theme for Business Partner Live, with light and dark mode.
 1. Dashboard > Appearance > Themes > Add New > Upload Theme > choose businesspartner-live.zip > Install > Activate.
 2. The theme automatically creates these pages with the right design:
    Home, Blog, About Us, Services, Start a Project, Hire Us (Pricing), Hire Team, Projects, Clients, Careers, Contact,
-   For Coaches, For Healthcare, For Education
+   For Coaches, For Healthcare, For Education, For Home Services, For Agencies, For Gyms,
+   For Real Estate, For E-commerce
    It also sets Home as the front page, Blog as the posts page, and creates the header & footer menus.
    (Existing pages with the same slug are reused, never deleted.)
 
@@ -23,9 +24,11 @@ Custom Green + White theme for Business Partner Live, with light and dark mode.
   Sample cards are shown until you publish your first item.
 * Blog: Posts > Add New. Featured Image = card image, first Category = badge.
   (Blog is not in the menus since 2.3.0; posts still open from their links.)
-* Industry pages (Coaches, Healthcare, Education): text is in inc/industries.php.
+* Industry pages (8 niches): text is in inc/industries.php.
 
 == Changelog ==
+2.4.0 - New industry pages: For Home Services, For Agencies (white label), For Gyms, For Real Estate,
+        For E-commerce. All 8 "Who we help" cards on Home now open their own page.
 2.3.2 - Normal mouse pointer hidden on desktop; the green ring and dot replace it (text fields keep the text cursor).
 2.3.1 - Cursor highlight (green ring) and click / tap ripple.
 2.3.0 - Green + White brand colors. Light / Dark mode toggle in the header (remembers the visitor's choice,

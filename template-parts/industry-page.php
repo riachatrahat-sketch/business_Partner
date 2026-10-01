@@ -1,6 +1,6 @@
 <?php
 /**
- * Industry landing page body (Coaches, Healthcare, Education).
+ * Industry landing page body (content comes from inc/industries.php).
  *
  * @package bplive
  *
