@@ -1,0 +1,13 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Packaged theme zips
+*.zip
+
+# Dependencies (if you add a build step later)
+node_modules/
+vendor/
