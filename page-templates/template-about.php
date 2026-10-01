@@ -13,13 +13,7 @@ if ( bpl_is_elementor_page() ) {
 get_header();
 
 $bpl_u       = 'https://images.unsplash.com/';
-$bpl_leaders = array(
-	array( 'Alex Morgan', 'Founder & CEO', 'Visionary leader with 10+ years in software architecture. Obsessed with clean code and scalable systems.', 'photo-1560250097-0b93528c311a' ),
-	array( 'Sarah Jenkins', 'Chief Technology Officer', 'Expert in cloud infrastructure and AI integration. Drives our technical strategy and innovation.', 'photo-1573496359142-b8d87734a5a2' ),
-	array( 'Marcus Chen', 'Creative Director', 'Award-winning designer who believes in the power of minimalism and user-centric design.', 'photo-1519085360753-af0119f7cbe7' ),
-	array( 'Elena Rodriguez', 'Head of Operations', 'Ensures smooth project delivery and client happiness. The glue that keeps the team together.', 'photo-1580489944761-15a19d654956' ),
-);
-$bpl_stats   = array(
+$bpl_stats = array(
 	array( '5', '+', 'Years experience' ),
 	array( '150', '+', 'Projects shipped' ),
 	array( '25', '+', 'Team members' ),
@@ -60,35 +54,21 @@ get_template_part(
 	</div>
 </section>
 
-<section class="section">
-	<div class="container">
-		<div class="section-head">
-			<span class="eyebrow" data-reveal>Leadership</span>
-			<h2 class="h2" data-reveal style="--d:.08s">Meet The <span class="text-grad">Leadership</span></h2>
-		</div>
-		<div class="grid grid-4">
-			<?php foreach ( $bpl_leaders as $bpl_i => $bpl_m ) : ?>
-				<article class="card card-hover leader" data-reveal style="--d:<?php echo esc_attr( $bpl_i * 0.08 ); ?>s">
-					<div class="leader-img"><img src="<?php echo esc_url( $bpl_u . $bpl_m[3] . '?ixlib=rb-1.2.1&auto=format&fit=crop&w=300&q=80' ); ?>" alt="<?php echo esc_attr( $bpl_m[0] ); ?>" loading="lazy"></div>
-					<h3><?php echo esc_html( $bpl_m[0] ); ?></h3>
-					<span class="role"><?php echo esc_html( $bpl_m[1] ); ?></span>
-					<p><?php echo esc_html( $bpl_m[2] ); ?></p>
-				</article>
-			<?php endforeach; ?>
-		</div>
-
-		<?php
-		while ( have_posts() ) :
-			the_post();
-			if ( '' !== trim( get_the_content() ) ) :
-				?>
-				<div class="entry-content" style="max-width:860px;margin:70px auto 0"><?php the_content(); ?></div>
-				<?php
-			endif;
-		endwhile;
+<?php
+// Text added to this page in the editor is shown here.
+while ( have_posts() ) :
+	the_post();
+	if ( '' !== trim( get_the_content() ) ) :
 		?>
-	</div>
-</section>
+		<section class="section">
+			<div class="container">
+				<div class="entry-content" style="max-width:860px;margin:0 auto"><?php the_content(); ?></div>
+			</div>
+		</section>
+		<?php
+	endif;
+endwhile;
+?>
 
 <?php
 get_template_part( 'template-parts/cta-band', null, array( 'title' => 'Ready to <span class="text-grad">Work With Us?</span>', 'lead' => 'Let’s turn your vision into reality. Schedule a call with our team today.' ) );

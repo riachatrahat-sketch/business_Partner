@@ -3,7 +3,7 @@
 Custom WordPress theme for [businesspartner.live](https://businesspartner.live).
 Green + White brand, light and dark mode, smooth animations, and Elementor support.
 
-**Version:** 2.4.1 · **Requires:** WordPress 6.0+, PHP 7.4+
+**Version:** 2.4.2 · **Requires:** WordPress 6.0+, PHP 7.4+
 
 ## Install on WordPress
 
