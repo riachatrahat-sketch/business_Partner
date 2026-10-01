@@ -78,11 +78,11 @@ $bpl_report = '<div class="bento-visual viz-report" aria-hidden="true">
 	<div class="container">
 		<div class="split-head">
 			<div>
-				<span class="eyebrow" data-reveal><?php esc_html_e( 'What your team does', 'bplive' ); ?></span>
-				<h2 class="h2" data-reveal style="--d:.08s">One Team. <span class="text-grad">Everything You Need.</span></h2>
+				<span class="eyebrow" data-reveal><?php esc_html_e( 'All roles', 'bplive' ); ?></span>
+				<h2 class="h2" data-reveal style="--d:.08s">Every Role <span class="text-grad">You Can Hire</span></h2>
 			</div>
 			<div class="split-side" data-reveal style="--d:.16s">
-				<p class="lead"><?php esc_html_e( 'Every plan includes all of these roles. You decide what they work on each week, and your project manager makes sure it gets done.', 'bplive' ); ?></p>
+				<p class="lead"><?php esc_html_e( 'Hire one role or mix several in one plan. You decide what they work on each week, and your project manager makes sure it gets done.', 'bplive' ); ?></p>
 				<a class="text-link" href="<?php echo esc_url( bpl_page_url( 'services' ) ); ?>"><?php esc_html_e( 'All services', 'bplive' ); ?> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
 			</div>
 		</div>
@@ -90,14 +90,15 @@ $bpl_report = '<div class="bento-visual viz-report" aria-hidden="true">
 		<div class="bento">
 			<?php
 			$bpl_tile( $bpl_by['CRM & Web Development'], 'span-2 has-visual', $bpl_flow, 0 );
-			$bpl_tile( $bpl_by['Media Buying'], 'has-visual', $bpl_bars, 0.08 );
-			$bpl_tile( $bpl_by['SEO'], '', '', 0.16 );
+			$bpl_tile( $bpl_by['Media Buying'], 'span-2 has-visual', $bpl_bars, 0.08 );
 			$bpl_tile( $bpl_by['Appointment Setting'], 'span-2 has-visual', $bpl_chat, 0 );
-			$bpl_tile( $bpl_by['Social Media Management'], '', '', 0.08 );
+			$bpl_tile( $bpl_by['Sales Closing'], '', '', 0.08 );
 			$bpl_tile( $bpl_by['Video Editing'], '', '', 0.16 );
-			$bpl_tile( $bpl_by['Graphic Design'], '', '', 0 );
-			$bpl_tile( $bpl_by['Data Entry & Admin'], '', '', 0.08 );
-			$bpl_tile( $bpl_by['Project Manager'], 'span-2 is-dark has-visual', $bpl_report, 0.16 );
+			$bpl_tile( $bpl_by['SEO'], '', '', 0 );
+			$bpl_tile( $bpl_by['Social Media Management'], '', '', 0.08 );
+			$bpl_tile( $bpl_by['Graphic Design'], '', '', 0.16 );
+			$bpl_tile( $bpl_by['Data Entry & Admin'], '', '', 0.24 );
+			$bpl_tile( $bpl_by['Project Manager'], 'span-4 is-dark has-visual', $bpl_report, 0 );
 			?>
 		</div>
 	</div>

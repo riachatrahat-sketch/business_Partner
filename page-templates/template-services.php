@@ -16,9 +16,9 @@ get_template_part(
 	'template-parts/page-hero',
 	null,
 	array(
-		'eyebrow' => 'Our services',
-		'title'   => 'Everything You Need to <span class="text-grad">Grow</span>',
-		'lead'    => 'Marketing, tech and admin under one roof. Hire a monthly team or start a one-time project.',
+		'eyebrow' => 'Hire managed employees',
+		'title'   => 'The Right People to <span class="text-grad">Grow Your Business</span>',
+		'lead'    => 'Hire a trained video editor, appointment setter, closer and more, managed by us. Or give us a one-time project.',
 	)
 );
 get_template_part( 'template-parts/two-ways' );

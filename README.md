@@ -1,9 +1,9 @@
 # Business Partner Live – WordPress Theme
 
-Custom WordPress theme for [businesspartner.live](https://businesspartner.live).
+Custom WordPress theme for [businesspartner.live](https://businesspartner.live): hire managed employees (video editors, appointment setters, closers and more) and grow your business.
 Green + White brand, light and dark mode, smooth animations, and Elementor support.
 
-**Version:** 2.4.2 · **Requires:** WordPress 6.0+, PHP 7.4+
+**Version:** 2.5.0 · **Requires:** WordPress 6.0+, PHP 7.4+
 
 ## Install on WordPress
 

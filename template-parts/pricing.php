@@ -20,8 +20,21 @@ $bpl_note  = ! isset( $args['note'] ) || $args['note'];
 		<?php if ( $bpl_head ) : ?>
 			<div class="section-head">
 				<span class="eyebrow" data-reveal><?php esc_html_e( 'Pricing', 'bplive' ); ?></span>
-				<h2 class="h2" data-reveal style="--d:.08s">Simple, <span class="text-grad">Honest Pricing</span></h2>
-				<p class="lead" data-reveal style="--d:.16s"><?php esc_html_e( 'Hire a full team for a fixed monthly price, or pay once for a project.', 'bplive' ); ?></p>
+				<h2 class="h2" data-reveal style="--d:.08s">Simple Pricing. <span class="text-grad">Real Hours of Work.</span></h2>
+				<p class="lead" data-reveal style="--d:.16s"><?php esc_html_e( 'You pay for hours of a trained, managed employee. Pick the role, and we handle the hiring, training and quality.', 'bplive' ); ?></p>
+			</div>
+		<?php endif; ?>
+
+		<?php if ( ! $bpl_tip ) : ?>
+			<?php $bpl_p0 = bpl_plans()[0]; ?>
+			<div class="price-math" data-reveal style="--d:.2s" aria-label="<?php esc_attr_e( 'What the Starter plan buys', 'bplive' ); ?>">
+				<div><strong><?php echo esc_html( $bpl_p0['price'] ); ?></strong><span><?php esc_html_e( 'a month', 'bplive' ); ?></span></div>
+				<i class="fas fa-equals" aria-hidden="true"></i>
+				<div><strong><?php echo esc_html( $bpl_p0['hours'] ); ?>h</strong><span><?php esc_html_e( 'every weekday', 'bplive' ); ?></span></div>
+				<i class="fas fa-equals" aria-hidden="true"></i>
+				<div><strong>~<?php echo esc_html( bpl_monthly_hours( $bpl_p0['hours'] ) ); ?>h</strong><span><?php esc_html_e( 'of work a month', 'bplive' ); ?></span></div>
+				<i class="fas fa-plus" aria-hidden="true"></i>
+				<div><strong><?php esc_html_e( 'PM', 'bplive' ); ?></strong><span><?php esc_html_e( 'and a weekly report', 'bplive' ); ?></span></div>
 			</div>
 		<?php endif; ?>
 
@@ -33,7 +46,7 @@ $bpl_note  = ! isset( $args['note'] ) || $args['note'];
 			<div class="price-tabs-wrap" data-reveal style="--d:.2s">
 			<div class="price-tabs" role="tablist">
 				<span class="price-tabs-pill" aria-hidden="true"></span>
-				<button type="button" role="tab" id="tab-team" aria-controls="panel-team" aria-selected="true" class="is-active"><i class="fas fa-people-group" aria-hidden="true"></i> <?php esc_html_e( 'Monthly team', 'bplive' ); ?></button>
+				<button type="button" role="tab" id="tab-team" aria-controls="panel-team" aria-selected="true" class="is-active"><i class="fas fa-user-plus" aria-hidden="true"></i> <?php esc_html_e( 'Hire an employee', 'bplive' ); ?></button>
 				<button type="button" role="tab" id="tab-project" aria-controls="panel-project" aria-selected="false" tabindex="-1"><i class="fas fa-rocket" aria-hidden="true"></i> <?php esc_html_e( 'One-time project', 'bplive' ); ?></button>
 			</div>
 			</div>
@@ -52,8 +65,14 @@ $bpl_note  = ! isset( $args['note'] ) || $args['note'];
 						</div>
 						<p class="plan-desc"><?php echo esc_html( $bpl_p['desc'] ); ?></p>
 						<div class="plan-price"><strong><?php echo esc_html( $bpl_p['price'] ); ?></strong><span>/<?php esc_html_e( 'month', 'bplive' ); ?></span></div>
+						<p class="plan-month">
+							<?php
+							/* translators: %s: hours per month */
+							printf( esc_html__( 'About %s hours of work a month', 'bplive' ), '<b>' . esc_html( bpl_monthly_hours( $bpl_p['hours'] ) ) . '</b>' );
+							?>
+						</p>
 						<div class="plan-meta">
-							<span><i class="fas fa-users" aria-hidden="true"></i> <?php echo esc_html( $bpl_p['people'] ); ?> <?php esc_html_e( 'professionals', 'bplive' ); ?></span>
+							<span><i class="fas fa-user-check" aria-hidden="true"></i> <?php esc_html_e( 'Any role', 'bplive' ); ?></span>
 							<span><i class="far fa-clock" aria-hidden="true"></i> <?php echo esc_html( $bpl_p['hours'] ); ?>h/<?php esc_html_e( 'day', 'bplive' ); ?></span>
 							<span><i class="far fa-calendar" aria-hidden="true"></i> <?php esc_html_e( 'Mon–Fri', 'bplive' ); ?></span>
 						</div>

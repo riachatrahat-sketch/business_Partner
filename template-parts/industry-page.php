@@ -13,6 +13,8 @@ if ( ! isset( $bpl_all[ $bpl_key ] ) ) {
 	return;
 }
 $bpl_ind    = $bpl_all[ $bpl_key ];
+$bpl_fixes  = bpl_industry_fixes();
+$bpl_fix    = isset( $bpl_fixes[ $bpl_key ] ) ? $bpl_fixes[ $bpl_key ] : array();
 $bpl_kses   = array( 'span' => array( 'class' => array() ), 'br' => array() );
 $bpl_prices = array(
 	'web'      => bpl_opt( 'price_web' ),
@@ -44,8 +46,8 @@ get_template_part(
 <section class="section ind-pains-section">
 	<div class="container">
 		<div class="section-head">
-			<span class="eyebrow" data-reveal><?php esc_html_e( 'Sound familiar?', 'bplive' ); ?></span>
-			<h2 class="h2" data-reveal style="--d:.08s">What Slows <span class="text-grad">You Down</span></h2>
+			<span class="eyebrow" data-reveal><?php esc_html_e( 'Your needs, covered', 'bplive' ); ?></span>
+			<h2 class="h2" data-reveal style="--d:.08s">Your Problem. <span class="text-grad">Who Fixes It.</span></h2>
 		</div>
 		<div class="ind-pains">
 			<?php foreach ( $bpl_ind['pains'] as $bpl_i => $bpl_p ) : ?>
@@ -53,10 +55,17 @@ get_template_part(
 					<span class="ind-pain-icon"><i class="<?php echo esc_attr( $bpl_p[0] ); ?>" aria-hidden="true"></i></span>
 					<h3><?php echo esc_html( $bpl_p[1] ); ?></h3>
 					<p><?php echo esc_html( $bpl_p[2] ); ?></p>
+					<?php if ( ! empty( $bpl_fix[ $bpl_i ] ) ) : ?>
+						<div class="ind-fixed">
+							<span class="ind-fixed-label"><i class="fas fa-arrow-down" aria-hidden="true"></i> <?php esc_html_e( 'Fixed by your', 'bplive' ); ?></span>
+							<span class="ind-fixed-role"><i class="<?php echo esc_attr( $bpl_fix[ $bpl_i ][0] ); ?>" aria-hidden="true"></i> <?php echo esc_html( $bpl_fix[ $bpl_i ][1] ); ?></span>
+							<p><?php echo esc_html( $bpl_fix[ $bpl_i ][2] ); ?></p>
+						</div>
+					<?php endif; ?>
 				</article>
 			<?php endforeach; ?>
 		</div>
-		<p class="ind-fix" data-reveal><i class="fas fa-arrow-down" aria-hidden="true"></i> <?php esc_html_e( 'One managed team fixes all three.', 'bplive' ); ?></p>
+		<p class="ind-fix" data-reveal><?php esc_html_e( 'You hire the role. We hire, train and manage the person.', 'bplive' ); ?></p>
 	</div>
 </section>
 
@@ -64,14 +73,13 @@ get_template_part(
 	<div class="container">
 		<div class="split-head">
 			<div>
-				<span class="eyebrow" data-reveal><?php esc_html_e( 'What your team does', 'bplive' ); ?></span>
+				<span class="eyebrow" data-reveal><?php esc_html_e( 'Roles you can hire', 'bplive' ); ?></span>
 				<h2 class="h2" data-reveal style="--d:.08s"><?php echo wp_kses( $bpl_ind['roles_head'], $bpl_kses ); ?></h2>
 			</div>
 			<div class="split-side" data-reveal style="--d:.16s">
 				<p class="lead">
 					<?php
-					/* translators: %s: number of professionals */
-					echo esc_html( sprintf( __( 'Every plan gives you %s professionals and a project manager. Here is what they do for a business like yours.', 'bplive' ), bpl_opt( 'plan_people' ) ) );
+					esc_html_e( 'Hire one of these roles or mix them in one plan. Each one is trained and managed by us, with a project manager on top.', 'bplive' );
 					?>
 				</p>
 			</div>

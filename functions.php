@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'BPL_VERSION', '2.4.2' );
+define( 'BPL_VERSION', '2.5.0' );
 define( 'BPL_DIR', get_template_directory() );
 define( 'BPL_URI', get_template_directory_uri() );
 

@@ -4,7 +4,8 @@ Tested up to: 6.8
 Requires PHP: 7.4
 License: GPLv2 or later
 
-Custom Green + White theme for Business Partner Live, with light and dark mode.
+Custom Green + White theme for Business Partner Live: hire managed employees (video editors,
+appointment setters, closers and more). Light and dark mode.
 
 == Installation ==
 1. Dashboard > Appearance > Themes > Add New > Upload Theme > choose businesspartner-live.zip > Install > Activate.
@@ -27,6 +28,11 @@ Custom Green + White theme for Business Partner Live, with light and dark mode.
 * Industry pages (8 niches): text is in inc/industries.php.
 
 == Changelog ==
+2.5.0 - New positioning: "Hire Managed Employees & Grow Your Business" (badge: "Hire your team, managed by us").
+        New Home section "Most hired": Video Editor -> Appointment Setter -> Sales Closer, with what each does,
+        the result, price and a hire button. New role: Sales Closing. Pricing now shows hours of work per month
+        and a "$300 = 2h every weekday = ~43h of work + PM" line. FAQ rewritten. Industry pages show which role
+        fixes each problem; closers added where they fit. Footer text and Pricing/Services copy updated.
 2.4.2 - About page: "Meet The Leadership" section removed.
 2.4.1 - Home hero heading animation: words rise in one by one, light sweep over the green words, pulsing badge dot.
 2.4.0 - New industry pages: For Home Services, For Agencies (white label), For Gyms, For Real Estate,

@@ -48,6 +48,12 @@ function bpl_team_roles() {
 			'tags'  => array( 'Speed to lead', 'Nurture', 'Outreach' ),
 		),
 		array(
+			'icon'  => 'fas fa-handshake',
+			'title' => 'Sales Closing',
+			'desc'  => 'A closer who takes your booked sales calls, follows up every proposal and turns leads into paying clients.',
+			'tags'  => array( 'Sales calls', 'Follow-up', 'Close-rate reports' ),
+		),
+		array(
 			'icon'  => 'fas fa-film',
 			'title' => 'Video Editing',
 			'desc'  => 'Long videos cut into short clips and reels to grow your organic reach.',
@@ -122,7 +128,7 @@ function bpl_plans() {
 			'price'    => bpl_opt( 'plan_starter_price' ),
 			'hours'    => bpl_opt( 'plan_starter_hours' ),
 			'people'   => $people,
-			'desc'     => 'For owners who want help with the basics every day.',
+			'desc'     => 'Part-time: 2 hours a day for one job, like calling every new lead or editing your daily videos.',
 			'featured' => false,
 		),
 		array(
@@ -130,7 +136,7 @@ function bpl_plans() {
 			'price'    => bpl_opt( 'plan_expansion_price' ),
 			'hours'    => bpl_opt( 'plan_expansion_hours' ),
 			'people'   => $people,
-			'desc'     => 'For growing businesses that need steady output.',
+			'desc'     => 'Half-day: enough for one role plus extra tasks, or two roles working side by side.',
 			'featured' => false,
 		),
 		array(
@@ -138,7 +144,7 @@ function bpl_plans() {
 			'price'    => bpl_opt( 'plan_growth_price' ),
 			'hours'    => bpl_opt( 'plan_growth_hours' ),
 			'people'   => $people,
-			'desc'     => 'A full-time team working on your business all day.',
+			'desc'     => 'Full-time: a trained employee working only on your business, all day.',
 			'featured' => true,
 		),
 	);
@@ -151,8 +157,8 @@ function bpl_plans() {
  */
 function bpl_plan_includes() {
 	return array(
-		'Marketing, video editing, operations & technical team',
-		'Fully managed by us',
+		'Pick the role: editor, setter, closer or any other',
+		'Hired, trained and managed by us',
 		'Dedicated project manager (bonus)',
 		'Weekly performance reports',
 		'Work tracked in Slack & ClickUp',
@@ -175,12 +181,12 @@ function bpl_process_steps() {
 		array(
 			'icon'  => 'fas fa-file-signature',
 			'title' => 'Sign up',
-			'desc'  => 'Pick a plan or a project. We set up your team and tools.',
+			'desc'  => 'Pick the role and the hours. We match a trained employee and set up your tools.',
 		),
 		array(
 			'icon'  => 'fas fa-list-check',
 			'title' => 'Assign tasks',
-			'desc'  => 'Send work to your team. Your project manager keeps it moving.',
+			'desc'  => 'Give your employee tasks. Your project manager checks the quality.',
 		),
 		array(
 			'icon'  => 'fab fa-slack',
@@ -214,13 +220,56 @@ function bpl_niches() {
  * @return array[]
  */
 function bpl_faqs() {
+	$hours = (int) bpl_opt( 'plan_starter_hours' );
 	return array(
-		array( 'What do I get with a monthly plan?', 'A dedicated team of ' . bpl_opt( 'plan_people' ) . ' professionals covering marketing, ads, SEO, social media, video, design, CRM and admin, plus a project manager at no extra cost. Plans differ only in hours per day.' ),
-		array( 'What is the difference between the plans?', 'Starter gives you ' . bpl_opt( 'plan_starter_hours' ) . ' hours of work per day, Expansion ' . bpl_opt( 'plan_expansion_hours' ) . ' hours and Growth ' . bpl_opt( 'plan_growth_hours' ) . ' hours, Monday to Friday. The team and services are the same.' ),
-		array( 'How do I talk to my team?', 'Through Slack for messages and ClickUp for tasks. Your project manager is your single point of contact and sends a performance report every week.' ),
+		array( 'What exactly do I get for ' . bpl_opt( 'plan_starter_price' ) . ' a month?', $hours . ' hours of work every weekday, about ' . bpl_monthly_hours( $hours ) . ' hours a month, from a trained employee in the role you choose. We hire, train and manage them, a project manager checks the quality, and you get a report every Friday.' ),
+		array( 'Which roles can I hire?', 'The most popular are video editors, appointment setters and sales closers. You can also hire a media buyer, SEO, social media manager, graphic designer, CRM and web developer or admin assistant, or mix several roles in one plan.' ),
+		array( 'What is the difference between the plans?', 'Only the hours. Starter is ' . bpl_opt( 'plan_starter_hours' ) . ' hours a day, Expansion ' . bpl_opt( 'plan_expansion_hours' ) . ' hours and Growth ' . bpl_opt( 'plan_growth_hours' ) . ' hours, Monday to Friday. Every plan includes the project manager and weekly reports.' ),
+		array( 'Who hires and trains the employee?', 'We do. You never post a job, interview or train anyone. You give the tasks; we make sure they get done well.' ),
+		array( 'How do I talk to my employee?', 'Through Slack for messages and ClickUp for tasks. Your project manager is your single point of contact and sends a performance report every week.' ),
 		array( 'Do you also do one-time projects?', 'Yes. Websites start from ' . bpl_opt( 'price_web' ) . ', apps from ' . bpl_opt( 'price_app' ) . ' and custom software from ' . bpl_opt( 'price_software' ) . '. Book a call and we will quote your project.' ),
-		array( 'How do I get started?', 'Book a free discovery call. We learn about your business, you pick a plan or project, and your team starts on the tasks you assign.' ),
-		array( 'Do I need to manage the team myself?', 'No. The team is fully managed by us. You tell your project manager what you need; they assign the work and check the quality.' ),
+	);
+}
+
+/**
+ * About how many working hours a month a daily plan gives (Mon–Fri, ~21.7 days).
+ *
+ * @param int $per_day Hours per day.
+ * @return int
+ */
+function bpl_monthly_hours( $per_day ) {
+	return (int) round( (float) $per_day * 21.7 );
+}
+
+/**
+ * The three most-hired roles (Home "Most hired" section).
+ *
+ * @return array[]
+ */
+function bpl_hot_roles() {
+	return array(
+		array(
+			'icon'    => 'fas fa-film',
+			'role'    => 'Video Editor',
+			'need'    => 'You record videos but never have time to edit and post them.',
+			'does'    => array( 'Cuts long videos into Reels, Shorts and TikToks', 'Adds captions, hooks, music and thumbnails', 'Edits ad creatives and testimonials', 'Delivers on a daily or weekly schedule' ),
+			'result'  => 'Your content goes out every week without you touching an editor.',
+		),
+		array(
+			'icon'    => 'fas fa-headset',
+			'role'    => 'Appointment Setter',
+			'need'    => 'New leads wait hours for a reply and go cold.',
+			'does'    => array( 'Calls and texts every new lead fast', 'Qualifies them with your questions', 'Books calls straight into your calendar', 'Follows up no-shows and old leads' ),
+			'result'  => 'More of your leads turn into booked calls.',
+			'hot'     => true,
+		),
+		array(
+			'icon'    => 'fas fa-handshake',
+			'role'    => 'Sales Closer',
+			'need'    => 'Your calendar has sales calls, but you are too busy to take them all.',
+			'does'    => array( 'Takes the sales calls your setter books', 'Uses your script, offer and prices', 'Follows up every open proposal', 'Reports close rate every week' ),
+			'result'  => 'More booked calls become paying clients, without you on every call.',
+		),
 	);
 }
 

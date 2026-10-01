@@ -17,8 +17,8 @@ get_template_part(
 	null,
 	array(
 		'eyebrow' => 'Pricing',
-		'title'   => 'Hire Your <span class="text-grad">Dedicated Team</span>',
-		'lead'    => sprintf( 'A fully managed team of %1$s professionals from %2$s/month. No hiring hassle. No micromanagement. Just results.', bpl_opt( 'plan_people' ), bpl_opt( 'plan_starter_price' ) ),
+		'title'   => 'Hire Managed <span class="text-grad">Employees</span>',
+		'lead'    => sprintf( 'A trained employee in the role you need from %1$s/month, hired and managed by us. No hiring hassle. No micromanagement. Just results.', bpl_opt( 'plan_starter_price' ) ),
 		'actions' => false,
 	)
 );
@@ -27,9 +27,9 @@ get_template_part(
 	'template-parts/services-grid',
 	null,
 	array(
-		'eyebrow' => 'Included in every plan',
-		'title'   => 'Everything Your <span class="text-grad">Team Can Do</span>',
-		'lead'    => 'All roles are included. Your project manager assigns the right person to each task.',
+		'eyebrow' => 'Roles you can hire',
+		'title'   => 'Every Role <span class="text-grad">You Can Hire</span>',
+		'lead'    => 'Pick one role or mix several in one plan. Your project manager assigns the right person to each task.',
 		'white'   => true,
 	)
 );

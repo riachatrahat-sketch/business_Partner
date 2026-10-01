@@ -45,7 +45,7 @@ function bpl_industries() {
 				array( 'fas fa-hashtag', 'Social Media', array( 'A month of content planned ahead', 'Posting, story polls and comment replies', 'Repurpose one idea across every platform' ) ),
 				array( 'fas fa-bullhorn', 'Media Buying', array( 'Meta and YouTube ads to your webinar or lead magnet', 'New ad versions tested every week', 'Cost per lead and per call in your report' ) ),
 				array( 'fas fa-pen-nib', 'Graphic Design', array( 'Lead magnets, workbooks and slide decks', 'Carousels and quote graphics', 'Course and community branding' ) ),
-				array( 'fas fa-magnifying-glass-chart', 'SEO', array( 'YouTube titles, descriptions and tags', 'Blog posts from your videos', 'A website that ranks for your topic' ) ),
+				array( 'fas fa-handshake', 'Sales Closer', array( 'Takes your booked discovery calls', 'Uses your script and offer, never income promises', 'Follows up every open proposal' ) ),
 				array( 'fas fa-table-list', 'Admin & Support', array( 'Client onboarding and scheduling', 'Inbox and community moderation', 'Student support questions answered' ) ),
 			),
 			'week'    => array(
@@ -199,7 +199,7 @@ function bpl_industries() {
 				array( 'fas fa-bullhorn', 'Media Buying', array( 'Google Local Services and search ads', 'Facebook ads for seasonal offers', 'Cost per booked job in your report' ) ),
 				array( 'fas fa-hashtag', 'Social Media', array( 'Before-and-after job posts', 'Seasonal tips and offers', 'Replies to comments and messages' ) ),
 				array( 'fas fa-film', 'Video Editing', array( 'Job-site clips turned into Reels', 'Team and truck intro videos', 'Short ads from your phone footage' ) ),
-				array( 'fas fa-pen-nib', 'Graphic Design', array( 'Door hangers, flyers and yard signs', 'Truck wrap and uniform artwork', 'Offer graphics for ads' ) ),
+				array( 'fas fa-handshake', 'Sales Closer', array( 'Follows up big-ticket quotes', 'Answers questions and handles objections', 'Books the start date' ) ),
 				array( 'fas fa-table-list', 'Admin & Dispatch Support', array( 'Job details entered into your CRM', 'Invoices and payment reminders', 'Supplier and schedule admin' ) ),
 			),
 			'week'    => array(
@@ -253,7 +253,7 @@ function bpl_industries() {
 				array( 'fas fa-hashtag', 'Social Media', array( 'Content calendars per client', 'Posting and community replies', 'Monthly content reports' ) ),
 				array( 'fas fa-magnifying-glass-chart', 'SEO', array( 'Local SEO and Google profiles', 'On-page SEO and blog content', 'Monthly ranking reports' ) ),
 				array( 'fas fa-headset', 'Appointment Setting', array( 'Speed-to-lead for your clients', 'Outreach to book your own sales calls', 'Lead list building' ) ),
-				array( 'fas fa-table-list', 'Admin & Reporting', array( 'Client reporting dashboards', 'CRM clean-up and data entry', 'Onboarding checklists' ) ),
+				array( 'fas fa-handshake', 'Sales Closer', array( 'Takes sales calls for your own agency', 'Follows up proposals and quotes', 'Reports close rate every week' ) ),
 			),
 			'week'    => array(
 				array( 'Mon', 'New client onboarded', 'Sub-account, funnel and tracking set up from your snapshot.' ),
@@ -305,7 +305,7 @@ function bpl_industries() {
 				array( 'fas fa-hashtag', 'Social Media', array( 'Class schedules and challenges', 'Member shout-outs and events', 'Replies to DMs and comments' ) ),
 				array( 'fas fa-bullhorn', 'Media Buying', array( 'Meta ads for trials and challenges', 'January and summer campaigns', 'Cost per trial in your report' ) ),
 				array( 'fas fa-magnifying-glass-chart', 'Local SEO & Reviews', array( 'Google Business Profile updates', 'Review requests from happy members', 'Rank for "gym near me"' ) ),
-				array( 'fas fa-pen-nib', 'Graphic Design', array( 'Challenge and offer graphics', 'Posters and in-gym signage', 'Merch and T-shirt artwork' ) ),
+				array( 'fas fa-handshake', 'Membership Sales', array( 'Calls every trial member after their visit', 'Explains memberships and offers', 'Signs up members and tracks conversion' ) ),
 				array( 'fas fa-table-list', 'Admin & Member Support', array( 'Membership records and freezes', 'Billing reminders', 'Member questions answered' ) ),
 			),
 			'week'    => array(
@@ -430,6 +430,57 @@ function bpl_industries() {
 				array( 'Can your team handle customer support?', 'Yes. They answer order, shipping and return questions using replies you approve, and pass anything unusual to you.' ),
 				array( 'When should we start before Black Friday?', 'August or September, so new creatives, flows and support are ready before November.' ),
 			),
+		),
+	);
+}
+
+/**
+ * For each industry: who fixes each of the three problems, and how.
+ * Same order as 'pains'. [ icon, role, how ].
+ *
+ * @return array
+ */
+function bpl_industry_fixes() {
+	return array(
+		'coaches'       => array(
+			array( 'fas fa-film', 'Video Editor', 'Cuts every podcast, live and webinar into a week of Reels and Shorts.' ),
+			array( 'fas fa-headset', 'Appointment Setter', 'Replies to every DM the same day, qualifies them and books the call.' ),
+			array( 'fas fa-code', 'Funnel & CRM Developer', 'Builds and fixes your funnels, emails and community, so you never touch the tech.' ),
+		),
+		'healthcare'    => array(
+			array( 'fas fa-headset', 'Appointment Setter', 'Calls back and texts every new enquiry and books the consultation.' ),
+			array( 'fas fa-code', 'CRM Specialist', 'Sets up recall and rebooking reminders that go out every week.' ),
+			array( 'fas fa-hashtag', 'Social Media Manager', 'Plans and posts every week and asks happy patients for reviews.' ),
+		),
+		'education'     => array(
+			array( 'fas fa-headset', 'Admissions Setter', 'Answers every enquiry the same day and books visits and demo classes.' ),
+			array( 'fas fa-bullhorn', 'Media Buyer & SEO', 'Runs admission ads and gets your course pages found on Google.' ),
+			array( 'fas fa-table-list', 'Admin Assistant', 'Handles registrations, fee reminders, timetables and certificates.' ),
+		),
+		'home-services' => array(
+			array( 'fas fa-headset', 'Appointment Setter', 'Calls back every missed call and web form, and books the job.' ),
+			array( 'fas fa-handshake', 'Sales Closer', 'Follows up every estimate, answers questions and gets the yes.' ),
+			array( 'fas fa-star', 'Reviews & Local SEO', 'Asks every happy customer for a review and keeps your Google profile active.' ),
+		),
+		'agencies'      => array(
+			array( 'fas fa-user-plus', 'Managed Specialists', 'Add an editor, media buyer or developer this week, with no hiring.' ),
+			array( 'fas fa-user-tie', 'Project Manager', 'Runs delivery for every client, so your time goes to selling.' ),
+			array( 'fas fa-coins', 'Fixed Monthly Price', 'One set price for delivery, so each new client adds profit.' ),
+		),
+		'gyms'          => array(
+			array( 'fas fa-headset', 'Appointment Setter', 'Replies to every lead within minutes and books the free trial.' ),
+			array( 'fas fa-code', 'Retention Specialist', 'Sends first-90-days check-ins, missed-class nudges and win-back offers.' ),
+			array( 'fas fa-film', 'Video Editor', 'Turns your class footage into Reels every week.' ),
+		),
+		'real-estate'   => array(
+			array( 'fas fa-headset', 'ISA / Appointment Setter', 'Calls and texts every new lead fast and books the appointment.' ),
+			array( 'fas fa-code', 'CRM & Nurture Specialist', 'Keeps every lead warm with useful updates until they are ready.' ),
+			array( 'fas fa-film', 'Video Editor', 'Turns each listing into a tour video, Reels and posts.' ),
+		),
+		'ecommerce'     => array(
+			array( 'fas fa-film', 'Video Editor & Designer', 'Makes new ad creatives every week, so you always have fresh ads to test.' ),
+			array( 'fas fa-headset', 'Customer Support', 'Answers order, shipping and return questions every day.' ),
+			array( 'fas fa-store', 'Store Assistant', 'Uploads products, updates banners and sets up discount codes.' ),
 		),
 	);
 }

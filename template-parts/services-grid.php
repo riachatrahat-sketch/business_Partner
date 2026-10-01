@@ -12,7 +12,7 @@ $bpl_a = wp_parse_args(
 	array(
 		'eyebrow' => 'What your team does',
 		'title'   => 'One Team. <span class="text-grad">Everything You Need.</span>',
-		'lead'    => 'Every plan includes all of these roles. You decide what they work on each week.',
+		'lead'    => 'Hire one role or mix several in one plan. You decide what they work on each week.',
 		'white'   => false,
 	)
 );

@@ -27,7 +27,7 @@ function bpl_defaults() {
 		'linkedin'        => '',
 		'tiktok'          => '',
 		'youtube'         => '',
-		'footer_desc'     => 'We create high-performance software for mobile, web, and cloud—built with cybersecurity, clean design, and enterprise infrastructure in mind.',
+		'footer_desc'     => 'Hire managed employees and grow your business. We hire, train and manage video editors, appointment setters, closers and more, so you can focus on running your business.',
 		'address'         => "Bangladesh\nServing clients worldwide",
 		'hours'           => "Mon - Fri: 9:00 - 18:00\nWeekend: By appointment",
 		'newsletter_url'  => '',
